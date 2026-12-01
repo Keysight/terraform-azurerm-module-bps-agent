@@ -1,4 +1,4 @@
-Keysight# module-bps-agent/azurerm
+# module-bps-agent/azurerm
 
 ## Description
 Terraform module for BreakingPoint agent deployment on Microsoft Azure
